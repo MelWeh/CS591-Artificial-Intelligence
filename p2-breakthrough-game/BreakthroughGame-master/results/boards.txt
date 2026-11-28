@@ -1,0 +1,59 @@
+=== standard matchup 1 run 1: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+. . . . W . . .
+. . B . . . . .
+W . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . W . . . . .
+. . . . . . W .
+W W W W W . . .
+
+=== standard matchup 2 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive2) ===
+B . B B B B B B
+. . . . . . B B
+. W . B . B . .
+B . . B . . . .
+. . B . . W . W
+W . . . W W . W
+. . . W . W W .
+W B . W W . . W
+
+=== standard matchup 3 run 1: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. . . . . . B B
+B . B B . . B B
+B . B . . . B B
+. . . . . . W .
+. . . . . . . .
+. . W . . . W .
+. . . . . . . .
+B . W W W W W W
+
+=== standard matchup 4 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+B B B B B B B B
+. . . . . . B B
+. . . . . . . .
+. . . . . . . .
+. . . W . W W .
+W . . . B . . .
+. . . . W . W .
+B . . . . . W .
+
+=== standard matchup 5 run 1: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+B . W . . . B B
+B . . . B . B B
+B . . . . . B .
+B B B . . . B .
+. . . W . . W .
+W W W . W W W W
+W . . . W . . .
+W W . . . . . W
+
+=== standard matchup 6 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . B . B B B
+. B . B . . . .
+. . . . . . . .
+B W B B . . . .
+. . . . . . . .
+W . . W . . W .
+W . . W W . . .
+W . . W . . B W
