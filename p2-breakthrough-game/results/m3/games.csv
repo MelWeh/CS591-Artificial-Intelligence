@@ -1,0 +1,2 @@
+variant,matchup,run,swapped,black,white,winner,total_moves,black_nodes,white_nodes,black_moves,white_moves,black_time,white_time,black_captures,white_captures,black_left,white_left
+standard,3,1,False,alphabeta(Defensive2),alphabeta(Offensive1),1,59,1400465,2612503,30,29,33.86599099915475,43.238976599415764,9,4,12,7

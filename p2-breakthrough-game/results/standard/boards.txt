@@ -1,0 +1,599 @@
+=== standard matchup 1 run 1: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+W . B B B B B .
+. . . . . . B .
+. . . . B . . .
+. B . . . . . .
+. . . . . . W .
+. . . . . . W .
+. . W . W . . .
+W W W W W W W W
+
+=== standard matchup 1 run 2: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+B . W B . . . B
+. . . . . . . .
+. B . . . B . .
+. . . . . . . .
+. . . . W . . .
+B . . . . . . .
+. . . . . . W .
+W W W W W W W W
+
+=== standard matchup 1 run 3: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+B . B B B B W .
+. B . . . . . .
+. . . . . . . .
+B . . . . . . .
+. . . . . . . .
+. . W . . . . .
+. . . . . . . W
+W W W W W W W W
+
+=== standard matchup 1 run 4: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B B B W . .
+. . . . . . . .
+B . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . W . . W . .
+W . . . . . . .
+W W W W W W W W
+
+=== standard matchup 1 run 5: Black=minimax(Offensive1)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B B B W . .
+B . . . . B . .
+. . . B . . . B
+B . . . . . . .
+. . . . . . . .
+. . . . . . . .
+W W W W . . . W
+W W W W W W W W
+
+=== standard matchup 1(swapped) run 1: Black=alphabeta(Offensive1)  White=minimax(Offensive1)  winner=alphabeta(Offensive1) ===
+B B . B . B B B
+. . . B . . . .
+. B . . . B . .
+. . . . . . . .
+. . W . . . . .
+. . . . . . . .
+W W W . . . W .
+. W W B W . . W
+
+=== standard matchup 1(swapped) run 2: Black=alphabeta(Offensive1)  White=minimax(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B . B B . B
+. . . B . B . B
+. B B . . . . .
+. . . . . . . .
+. . W . . . . .
+. . . . . . . .
+W W . . . . . .
+. . . W B . . .
+
+=== standard matchup 1(swapped) run 3: Black=alphabeta(Offensive1)  White=minimax(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B B B B B B
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . W . . .
+. . . . . . W .
+B . . . W . . .
+
+=== standard matchup 1(swapped) run 4: Black=alphabeta(Offensive1)  White=minimax(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B B B B B B
+B . . . . . . B
+. . . . . . . .
+. . . . B . . .
+. . . . . W . .
+. . . . . . . .
+. W . . . . . .
+. B . . W . W W
+
+=== standard matchup 1(swapped) run 5: Black=alphabeta(Offensive1)  White=minimax(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B . B B B B
+. . . . B . B .
+B . . . . . . .
+. . . . B . . .
+. . W . . . . .
+. . . . . . . .
+. . . . . W W W
+B . . . W . . .
+
+=== standard matchup 2 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive2) ===
+. . . . . . B B
+. . . . . . B .
+B . . . . . B .
+B W . B . B . .
+. B . B . B . .
+. . . W . . . .
+W W . W . W . W
+. . . B . . . .
+
+=== standard matchup 2 run 2: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive2) ===
+. . . . . . . B
+. . . . . . . .
+B B B B B . . .
+. . . . . . . .
+B W . . . B B .
+. . . . . . . .
+. . . . . . W W
+. . B . . . . .
+
+=== standard matchup 2 run 3: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+. W . . . B B B
+. . . . . . . .
+B . . . . . B .
+B B . . . . B .
+. . . . B . W B
+W B W . W . . W
+W . . . . . . W
+W . . . . . . .
+
+=== standard matchup 2 run 4: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive2) ===
+. B B B B B B B
+. . . . . . . B
+. B . . B B B .
+B B W . . . . .
+. . . . . . W W
+W . W . W . W W
+W . . W . . . W
+W B W . . W . W
+
+=== standard matchup 2 run 5: Black=alphabeta(Offensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive2) ===
+. . . . . . B B
+. . . . . . . .
+. . . B B . . .
+. . . B . . . .
+B W B . . B B .
+. . . . . . . .
+. . W . . . . W
+. . B . . . . .
+
+=== standard matchup 2(swapped) run 1: Black=alphabeta(Defensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W . . . . . . .
+. . B . . . B B
+. . . . B B B B
+W . . . . . . .
+W B . . W W W W
+. . . . . . . .
+. . . . W . . .
+. . . . . W W W
+
+=== standard matchup 2(swapped) run 2: Black=alphabeta(Defensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W . . . . . . .
+B . B . B B B .
+. B . B . B B B
+. . B . B . B B
+W B W . W . . .
+. . W . . W W W
+. W . . . . . W
+. . . W W W W W
+
+=== standard matchup 2(swapped) run 3: Black=alphabeta(Defensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+. . . . . . . .
+. . . . . . . .
+W . W W W W . .
+W . . . . W W .
+. . . . . . . .
+. . . . . . . .
+. . . W . . . .
+. . . . W W W W
+
+=== standard matchup 2(swapped) run 4: Black=alphabeta(Defensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+B . W . . B . .
+B B . . B . B .
+. B . B . B B B
+. W . . . . . B
+W W W . W . . W
+. . B . . . W W
+. . W . . . . .
+. . . W W W W W
+
+=== standard matchup 2(swapped) run 5: Black=alphabeta(Defensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+B W B . . B B B
+. . . . B . . .
+B B . . . B B B
+. B . B . . . .
+B . . W . . . .
+. W . . . W . .
+. . . . . . W W
+W W W W W W W W
+
+=== standard matchup 3 run 1: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. . B . B . B B
+. . B . B B . B
+B B B . . . . B
+. . . . . . . .
+. . . W . . . .
+. . . . . . . .
+. . . . . . W W
+W W B W . W W W
+
+=== standard matchup 3 run 2: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+. B B W . . B B
+. B . . . B B B
+. B B . . . . B
+. . B . . . . .
+. . . . . . . .
+. . . . . . W .
+B . . . . . . W
+W W W W W W W W
+
+=== standard matchup 3 run 3: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. B . . B . . B
+. B . . B . . B
+. B . . B . . B
+. . . B . . . B
+. . W . . . . .
+. . . . . . . .
+. . . . . . . .
+W W B . . W W W
+
+=== standard matchup 3 run 4: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. . . B . . . B
+. B B B . . . B
+W B . . . . . B
+. . . . . . . B
+. . . W . . . .
+. . . . . . . .
+W . . . . . . .
+B . . W W W W W
+
+=== standard matchup 3 run 5: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. . . . B . . B
+. . . . B . . B
+. . . . B . . .
+B . . . B . B .
+. . . . . . . .
+. . . . . B . .
+. . . W . . . .
+B . . . . . W W
+
+=== standard matchup 3(swapped) run 1: Black=alphabeta(Offensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive2) ===
+W . B . B . B .
+. . . . . . . .
+. . . . . . . .
+. . . . . B . .
+. . . . W W W .
+. . W . . . W .
+. . W . W . W .
+. . W . . . . .
+
+=== standard matchup 3(swapped) run 2: Black=alphabeta(Offensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive2) ===
+B B W B . B . B
+. . . . . . B B
+. . . . . . . .
+. . . B . . . .
+. . . . . . . .
+W . . W W . W .
+W . . W . . W W
+W . . . . . W W
+
+=== standard matchup 3(swapped) run 3: Black=alphabeta(Offensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive2) ===
+B B B . W B . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+W W . W B . . W
+. . . W . W . W
+. . . W . . . W
+
+=== standard matchup 3(swapped) run 4: Black=alphabeta(Offensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive1) ===
+B B B B B B B B
+W . . . . . . .
+. . . . . . . .
+. . . . . B B .
+. . . . . . . .
+W . . W . . W W
+W . W . . . W W
+W . B . . . W W
+
+=== standard matchup 3(swapped) run 5: Black=alphabeta(Offensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive2) ===
+W . . . . . B B
+. . . . B . . .
+. . . . . . . .
+. . . . . . . .
+. W . . . . W W
+. . . . . . W .
+. . W . . . . .
+. . . . . . W W
+
+=== standard matchup 4 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+B . B B B B B B
+. . B . . . B B
+. . . . . . . .
+. . . . . . . .
+. . . . . W . .
+. . . . . . . .
+. W . . W . . .
+. W B . . . W W
+
+=== standard matchup 4 run 2: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+. . . B . B B B
+. . . . . . . B
+. . B . . . . .
+. . . . . W . .
+. . . . . . . .
+. . . . . . . .
+. . . W W . . .
+W B . . . . . .
+
+=== standard matchup 4 run 3: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+. . . B B B B B
+. B . . . . . B
+. B . . . B . .
+. . . W . . B .
+. . . . . . . .
+. . . . . . W W
+. . . . . . . .
+W B W W . W W W
+
+=== standard matchup 4 run 4: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+B B B B B B B B
+. . . . . . B B
+. . . B . . . .
+. . . B . . . .
+W . . . . . . .
+. . . . . . . .
+. . . W . W W W
+W B . . W W W W
+
+=== standard matchup 4 run 5: Black=alphabeta(Offensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive2) ===
+. B B B B B B B
+B . . . . . . .
+W . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . W . . . . .
+. . W . . . . .
+. . W B . . W W
+
+=== standard matchup 4(swapped) run 1: Black=alphabeta(Offensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+. B . B B . W B
+. . . . . . . .
+. . . B . . . .
+. . . . . . . .
+W B . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . W W W W W W
+
+=== standard matchup 4(swapped) run 2: Black=alphabeta(Offensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W . . . B B B .
+. . . . . . B .
+. . . . . . . .
+B . . . . W . .
+. . . . . W . .
+. . . . . . . .
+W . . . . . . .
+. W W W W W W W
+
+=== standard matchup 4(swapped) run 3: Black=alphabeta(Offensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+B B . . W B . B
+. . . B . . . .
+. . . . . . . .
+. . . . . . . .
+. B . . . . . .
+. . . . . . . .
+W . . . . . W .
+. W W W . . W W
+
+=== standard matchup 4(swapped) run 4: Black=alphabeta(Offensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+. W . . . . . B
+. B . . . B B .
+. B . . . . . .
+. . . . . . . .
+. . . . . B . .
+. . . . . . . .
+. . . . . . . .
+. W . W W W W W
+
+=== standard matchup 4(swapped) run 5: Black=alphabeta(Offensive1)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+B W . . . . B .
+. . . B B B B B
+. . . . . . . .
+B . . . . . . .
+. . W . . . . .
+. . . . . W . .
+. . . . . . . W
+W W W W W W W W
+
+=== standard matchup 5 run 1: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+. . . W . . . .
+. . . . . . B .
+W . . . W . W .
+. . . . W . W .
+W . . . . . . W
+. . W . W . W W
+W W . . . . . .
+. . . . . . . W
+
+=== standard matchup 5 run 2: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+W . . B B . . B
+. . . . . . . .
+. . W W . . . .
+. . . . . B W .
+W . . . W . W .
+. W . . . W . .
+W . . W W . W .
+. . . . W . . .
+
+=== standard matchup 5 run 3: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+. W . . . . B B
+B B . . . B B B
+B B . . B B . B
+. . . . . . . B
+. . . W W W . .
+B . W W W . . W
+W W W . . . . .
+W . . . W . W W
+
+=== standard matchup 5 run 4: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive2) ===
+B . . . B B . B
+B . . . B . . B
+. . . . . B . .
+B W B B B B . .
+. . . . . . . .
+. . . W W . . .
+. W W . W . W .
+W . . . W . B W
+
+=== standard matchup 5 run 5: Black=alphabeta(Defensive2)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive2) ===
+. . . B . . . B
+. . . B . . . B
+W B . B . B . B
+. . . B . B . B
+. . . W . W . W
+W . W W W W W W
+. . . . W . . .
+B W . . . . . .
+
+=== standard matchup 5(swapped) run 1: Black=alphabeta(Defensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive1) ===
+. B B . . . . .
+. . B . . B B .
+B . B . B . B .
+B W . B B B B B
+. . . . . . . .
+. . . W W W . W
+W . . . . W . W
+W . B W . . . W
+
+=== standard matchup 5(swapped) run 2: Black=alphabeta(Defensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive1) ===
+. . . . . . . .
+W B . . . . . .
+B . . . B . B B
+. . B B B B B .
+. . . B . . . .
+. . . W . . W W
+. . . W . . . W
+B . . . . . . W
+
+=== standard matchup 5(swapped) run 3: Black=alphabeta(Defensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive1) ===
+B . . . . . . B
+. . B . . . . .
+. . . . B . B .
+. . . . B . B .
+. B . B . W B .
+. . . . . B . .
+. . . . . . . .
+B . W . . . . W
+
+=== standard matchup 5(swapped) run 4: Black=alphabeta(Defensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive1) ===
+B B . . . . . .
+B . B B B B B B
+W . B . B . . B
+. . . . B . B B
+. W W . . . . .
+. W W . . . W W
+. W W . . . W W
+. W W B . . W W
+
+=== standard matchup 5(swapped) run 5: Black=alphabeta(Defensive1)  White=alphabeta(Defensive2)  winner=alphabeta(Defensive1) ===
+. . . . . . . .
+. . B . B B B .
+. . B . . B B B
+. . B . . . . .
+. B . . . . . .
+B . . . . B B .
+. . . . . . W .
+B . . . . . . .
+
+=== standard matchup 6 run 1: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . . . B B B
+. . B . . . . .
+B . . . . . B .
+. . B . . W . .
+B B . . . B . .
+. . . . . . . .
+W . . . . . W W
+W B . . . . . .
+
+=== standard matchup 6 run 2: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . . . B B B
+. . B . . . . .
+B . . . . . B .
+. . B . . W . .
+B B . . . B . .
+. . . . . . . .
+W . . . . . W W
+W B . . . . . .
+
+=== standard matchup 6 run 3: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . . . B B B
+. . B . . . . .
+B . . . . . B .
+. . B . . W . .
+B B . . . B . .
+. . . . . . . .
+W . . . . . W W
+W B . . . . . .
+
+=== standard matchup 6 run 4: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . . . B B B
+. . B . . . . .
+B . . . . . B .
+. . B . . W . .
+B B . . . B . .
+. . . . . . . .
+W . . . . . W W
+W B . . . . . .
+
+=== standard matchup 6 run 5: Black=alphabeta(Offensive2)  White=alphabeta(Defensive2)  winner=alphabeta(Offensive2) ===
+. . . . . B B B
+. . B . . . . .
+B . . . . . B .
+. . B . . W . .
+B B . . . B . .
+. . . . . . . .
+W . . . . . W W
+W B . . . . . .
+
+=== standard matchup 6(swapped) run 1: Black=alphabeta(Defensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W B . . B . B .
+. . . B B . B B
+B . . B B . B .
+. . . . . . B .
+. . B W . . W .
+. . . W . . W .
+W . . . . . . .
+. W W W W W W W
+
+=== standard matchup 6(swapped) run 2: Black=alphabeta(Defensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W B . . B . B .
+. . . B B . B B
+B . . B B . B .
+. . . . . . B .
+. . B W . . W .
+. . . W . . W .
+W . . . . . . .
+. W W W W W W W
+
+=== standard matchup 6(swapped) run 3: Black=alphabeta(Defensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W B . . B . B .
+. . . B B . B B
+B . . B B . B .
+. . . . . . B .
+. . B W . . W .
+. . . W . . W .
+W . . . . . . .
+. W W W W W W W
+
+=== standard matchup 6(swapped) run 4: Black=alphabeta(Defensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W B . . B . B .
+. . . B B . B B
+B . . B B . B .
+. . . . . . B .
+. . B W . . W .
+. . . W . . W .
+W . . . . . . .
+. W W W W W W W
+
+=== standard matchup 6(swapped) run 5: Black=alphabeta(Defensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W B . . B . B .
+. . . B B . B B
+B . . B B . B .
+. . . . . . B .
+. . B W . . W .
+. . . W . . W .
+W . . . . . . .
+. W W W W W W W

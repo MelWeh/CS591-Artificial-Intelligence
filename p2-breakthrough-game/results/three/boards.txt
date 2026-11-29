@@ -1,0 +1,59 @@
+=== three matchup 2 run 1: Black=alphabeta(Offensive3W)  White=alphabeta(Defensive1)  winner=alphabeta(Defensive1) ===
+. . . W W W . B
+. . . . . . . .
+. . . . B . B .
+. . B . . . . .
+. . . . . . . .
+W B . W W . W .
+. W . . . W . .
+. W . . . . B B
+
+=== three matchup 2 run 2: Black=alphabeta(Offensive3W)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive3W) ===
+B . B . . . B B
+. . B . . . . .
+. . . . . . B B
+W . . B . . . .
+B . B . B . . .
+. . . . W . . .
+W W W . W . . .
+. W . . B B B .
+
+=== three matchup 2 run 3: Black=alphabeta(Offensive3W)  White=alphabeta(Defensive1)  winner=alphabeta(Offensive3W) ===
+W W . . B B B B
+. . . . . . . .
+B W B . . . . .
+. B . . W W W .
+B . B W . . . W
+W . W . . . . .
+. W . . . W . W
+. W W W . B B B
+
+=== three matchup 3 run 1: Black=alphabeta(Defensive3W)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+. W W . W . . B
+. . . . . . . .
+. . . . . . . .
+. . B . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+B B . . . . . .
+
+=== three matchup 3 run 2: Black=alphabeta(Defensive3W)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive3W) ===
+. . . . B B B B
+. . B B . . . .
+B . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . W .
+. . . . . . . .
+B . . B . . . W
+
+=== three matchup 3 run 3: Black=alphabeta(Defensive3W)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive3W) ===
+W . . . . . . B
+. . . . . . . .
+. . . . . . . .
+. . . . . W . .
+. . W . . . . .
+. . . . . . . .
+. . . . . . . .
+B B B . . . . .

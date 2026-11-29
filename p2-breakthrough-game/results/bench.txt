@@ -1,0 +1,13 @@
+TABLE 1 - same depth: nodes expanded and seconds per decision (mean of 12 positions)
+depth | plain alpha-beta     | iterative deepening  | ID + transposition table
+  4   |      3935 nodes  0.19s |      4280 nodes  0.17s |      3226 nodes  0.12s
+  5   |     51197 nodes  1.18s |     51200 nodes  1.28s |     32158 nodes  0.83s
+  6   |    193019 nodes  6.71s |    226314 nodes  6.82s |     86907 nodes  2.59s
+
+TABLE 2 - same time budget (0.5 s/move, max depth 12): depth completed
+  iterative deepening only   mean depth 4.1  (min 4, max 5)
+  ID + transposition table   mean depth 4.2  (min 4, max 5)
+  plain alpha-beta, fixed depth 5 takes 1.16 s/move on average
+
+TABLE 3 - quality check: chosen move has the same minimax value as plain alpha-beta
+  equal value in 24/24 comparisons

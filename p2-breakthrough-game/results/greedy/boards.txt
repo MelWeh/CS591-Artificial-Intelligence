@@ -1,0 +1,79 @@
+=== standard matchup G1 run 1: Black=greedy(Offensive2)  White=minimax(Offensive2)  winner=minimax(Offensive2) ===
+B W B B B B B B
+. . . . . B B B
+. . . . . . . .
+. . . . . . . .
+W B . . . . . .
+. . . . . . . .
+. . W W W W W W
+. W W W W W W W
+
+=== standard matchup G1(swapped) run 1: Black=minimax(Offensive2)  White=greedy(Offensive2)  winner=minimax(Offensive2) ===
+B B B B B B B B
+. . . . B B B B
+. . . . . . . .
+. . B . . . . .
+W . . . . . . .
+. . . . . . . .
+. . . . . . W W
+B W . W W W W W
+
+=== standard matchup G2 run 1: Black=greedy(Offensive2)  White=alphabeta(Offensive2)  winner=alphabeta(Offensive2) ===
+W . . B B B B B
+. B . . . . . .
+W . . . . . . .
+. . . . W . . .
+. . W . W . . .
+W . . . . . W .
+. . . . . . . .
+W . W W W W W W
+
+=== standard matchup G2(swapped) run 1: Black=alphabeta(Offensive2)  White=greedy(Offensive2)  winner=alphabeta(Offensive2) ===
+B B B B B B B B
+. . . . . . . .
+. . . . . . B .
+. . B . B B . .
+. . . . B . . .
+B . . . . . . .
+. W . . . . . .
+B . . W W W W W
+
+=== standard matchup G3 run 1: Black=greedy(Defensive2)  White=minimax(Defensive2)  winner=minimax(Defensive2) ===
+W . B . . B . B
+. . B . . B . B
+. . . . . B . B
+. . . . . B . W
+. W . . W B . W
+. W . . W . . W
+. . . W W . . .
+. . . W W . W W
+
+=== standard matchup G3(swapped) run 1: Black=minimax(Defensive2)  White=greedy(Defensive2)  winner=minimax(Defensive2) ===
+. . . . B B B B
+. . . . B . . B
+. B . . W . . B
+. B . . . . . .
+. B . . B . . .
+. . . . B . . W
+. . W . W . . .
+. . W . W . B W
+
+=== standard matchup G4 run 1: Black=greedy(Offensive2)  White=greedy(Defensive2)  winner=greedy(Offensive2) ===
+B B B B B B B B
+. . B B B B B B
+. . . . . . . .
+. . . . . . . .
+W . . . . . . .
+. . . W . W . W
+. . . W W W . W
+W B . . W W W W
+
+=== standard matchup G4(swapped) run 1: Black=greedy(Defensive2)  White=greedy(Offensive2)  winner=greedy(Offensive2) ===
+W . . . B B B B
+. . . B . B . B
+. . . B . B . B
+. . . B . . . .
+. . . . . . . .
+. . . . . . . .
+B . . W W W W W
+W W W W W W W W

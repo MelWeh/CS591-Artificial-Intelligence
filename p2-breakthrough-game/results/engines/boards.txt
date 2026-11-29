@@ -1,0 +1,19 @@
+=== standard matchup E1 run 1: Black=alphabeta(Offensive2)  White=abid(Offensive2)  winner=alphabeta(Offensive2) ===
+. . . . . . . .
+W . . . . B B .
+B . . . . . . .
+. . . . B . . B
+. . W . W . . W
+. . . . . . W .
+. . . . W . . .
+B . . . . . . .
+
+=== standard matchup E2 run 1: Black=alphabeta(Defensive2)  White=abid(Defensive2)  winner=abid(Defensive2) ===
+W . . . . . . B
+. . . . . . . B
+B . . B . B . B
+. . . B . B . B
+. W . . . W . W
+. W B W . W . W
+. . . W . . . W
+. . . . . . . W

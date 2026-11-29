@@ -1,0 +1,41 @@
+=== long matchup 2 run 1: Black=alphabeta(OffensiveLong)  White=alphabeta(Defensive1)  winner=alphabeta(OffensiveLong) ===
+. . B B B B B . . .
+. . . B B B B B B B
+. B . . . . . . W .
+. . . W W W W . W W
+W B W W W W W . W .
+
+=== long matchup 2 run 2: Black=alphabeta(OffensiveLong)  White=alphabeta(Defensive1)  winner=alphabeta(OffensiveLong) ===
+. . . B B B B . . .
+W B . B B B B B . B
+B . B W . . . . B .
+W . . . W W W . . .
+W . W W W W W W B W
+
+=== long matchup 2 run 3: Black=alphabeta(OffensiveLong)  White=alphabeta(Defensive1)  winner=alphabeta(OffensiveLong) ===
+. . . . B B B B B B
+. B W B B B B B B B
+B . . . . . . . . .
+. . W . W W W W W W
+W . B . W W W W W W
+
+=== long matchup 3 run 1: Black=alphabeta(DefensiveLong)  White=alphabeta(Offensive1)  winner=alphabeta(DefensiveLong) ===
+B . B . B . B . B B
+B . B . . . B . . .
+W . . . . . . . B .
+. W W . . W . . . .
+W . W B W . W W W W
+
+=== long matchup 3 run 2: Black=alphabeta(DefensiveLong)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+B B B W B . B . B B
+. . . . . . . B . B
+. . . . . . . . . .
+W W . B W . . . . W
+. . . . W . W W W W
+
+=== long matchup 3 run 3: Black=alphabeta(DefensiveLong)  White=alphabeta(Offensive1)  winner=alphabeta(Offensive1) ===
+. . B B W B . B B B
+B . . . . . B . B B
+. . . . . . . . . .
+. . B . . . . . W W
+W W W . . W W W W W

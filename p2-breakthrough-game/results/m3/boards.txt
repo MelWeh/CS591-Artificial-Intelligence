@@ -1,0 +1,9 @@
+=== standard matchup 3 run 1: Black=alphabeta(Defensive2)  White=alphabeta(Offensive1)  winner=alphabeta(Defensive2) ===
+. B . B . . B B
+. . W B . . B B
+B . . . . . . B
+B . . . . . . .
+. B . . . . . .
+. . . . . . . .
+. . W . . . . .
+W W W B . . W W

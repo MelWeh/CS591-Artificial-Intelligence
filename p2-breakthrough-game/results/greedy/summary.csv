@@ -1,0 +1,9 @@
+variant,matchup,swapped,games,black,white,black_wins,white_wins,draws,avg_total_moves,black_nodes_total,white_nodes_total,black_nodes_per_move,white_nodes_per_move,black_sec_per_move,white_sec_per_move,black_captures,white_captures
+standard,G1,False,1,greedy(Offensive2),minimax(Offensive2),0,1,0,28,325,214810,23.214285714285715,15343.57142857143,0.0005260928966371077,0.25339332854907426,1,5
+standard,G1,True,1,minimax(Offensive2),greedy(Offensive2),1,0,0,35,317645,379,17646.944444444445,22.294117647058822,0.2420896777572731,0.0005380058907629812,7,2
+standard,G2,False,1,greedy(Offensive2),alphabeta(Offensive2),0,1,0,50,573,1137297,22.92,45491.88,0.0004770959913730621,0.9398173639923334,2,10
+standard,G2,True,1,alphabeta(Offensive2),greedy(Offensive2),1,0,0,47,1438485,521,59936.875,22.652173913043477,1.0949191916539955,0.0003624522005734236,10,1
+standard,G3,False,1,greedy(Defensive2),minimax(Defensive2),0,1,0,58,675,447294,23.275862068965516,15423.931034482759,0.0005903930788667038,0.28452949998258004,2,6
+standard,G3,True,1,minimax(Defensive2),greedy(Defensive2),1,0,0,61,481913,681,15545.58064516129,22.7,0.2720015419406756,0.0005220599705353379,9,3
+standard,G4,False,1,greedy(Offensive2),greedy(Defensive2),1,0,0,21,258,240,23.454545454545453,24.0,0.000827963590960611,0.0007335900329053402,3,1
+standard,G4,True,1,greedy(Defensive2),greedy(Offensive2),0,1,0,32,381,378,23.8125,23.625,0.0012194500013720244,0.001275018774322234,2,4

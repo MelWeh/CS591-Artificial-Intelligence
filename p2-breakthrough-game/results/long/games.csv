@@ -1,0 +1,7 @@
+variant,matchup,run,swapped,black,white,winner,total_moves,black_nodes,white_nodes,black_moves,white_moves,black_time,white_time,black_captures,white_captures,black_left,white_left
+long,2,1,False,alphabeta(OffensiveLong),alphabeta(Defensive1),1,23,163021,183441,12,11,5.4112927003297955,4.461586500518024,6,6,14,14
+long,2,2,False,alphabeta(OffensiveLong),alphabeta(Defensive1),1,25,188621,203866,13,12,6.118052700068802,4.648128800094128,6,5,15,14
+long,2,3,False,alphabeta(OffensiveLong),alphabeta(Defensive1),1,19,160347,144436,10,9,4.943127299891785,3.6290617999620736,5,4,16,15
+long,3,1,False,alphabeta(DefensiveLong),alphabeta(Offensive1),1,31,651109,562110,16,15,15.50178029970266,12.209108299808577,9,9,11,11
+long,3,2,False,alphabeta(DefensiveLong),alphabeta(Offensive1),2,34,562978,443552,17,17,13.317667399998754,8.288149000145495,10,10,10,10
+long,3,3,False,alphabeta(DefensiveLong),alphabeta(Offensive1),2,30,559149,335326,15,15,15.114596500294283,6.696954000508413,9,9,11,11
