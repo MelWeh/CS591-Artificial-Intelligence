@@ -1,0 +1,8 @@
+time,human_plays,ai_search,ai_depth,ai_eval,winner,result,total_moves,ai_nodes_per_move,ai_sec_per_move
+2026-11-29T11:08:35,Black,alpha-beta,2,Offensive 2,White,AI wins,22,70,0.003
+2026-11-29T11:13:15,Black,alpha-beta,5,Offensive 2,White,AI wins,82,59016,1.21
+2026-11-29T11:16:02,Black,alpha-beta,5,Defensive 2,White,AI wins,54,86601,1.86
+2026-11-29T11:16:51,Black,alpha-beta,2,Defensive 2,Black,human wins,37,102,0.004
+2026-11-29T11:17:23,Black,minimax,3,Offensive 1,Black,human wins,35,11573,0.086
+2026-11-29T11:18:42,White,alpha-beta,4,Offensive 2,Black,AI wins,47,4402,0.139
+2026-11-29T11:27:09,Black,alpha-beta,4,Offensive 2,Black,human wins,81,6081,0.202
