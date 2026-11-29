@@ -165,7 +165,19 @@ class State:
             matrix[item[0]][item[1]] = 2
         return matrix
 
+    # Score for a finished game. Much larger than any heuristic value, so the search
+    # always prefers a win and avoids a loss whatever evaluation function is used.
+    WIN_SCORE = 1000000
+
     def utility(self, turn):
+        """Value of this position for player `turn`.
+
+        Terminal positions (a side has won) get +/- WIN_SCORE. The evaluation
+        functions below are only used for non-terminal positions, i.e. when the
+        search reaches its depth limit."""
+        winner = self.isgoalstate()
+        if winner != 0:
+            return self.WIN_SCORE if winner == turn else -self.WIN_SCORE
 
         if self.function == 0:
             return 0
@@ -324,30 +336,39 @@ class State:
         return 2 * mine + random.random()
     
     def offensive_heuristic2(self, turn):
+        """Offensive Heuristic 2 (designed to beat Defensive Heuristic 1).
 
+            4 * own_progress + 10 * captured
+          - 2 * enemy_progress - 5 * lost - 3 * enemy_farthest^2
+
+        own_progress    sum of rows each of our workers has advanced
+        captured        enemy workers we have taken
+        enemy_progress  sum of rows each enemy worker has advanced
+        lost            our workers the enemy has taken
+        enemy_farthest  rows advanced by the most advanced enemy worker
+
+        The positive terms (weights 4 and 10) make it offensive: advance and
+        capture. The negative terms are smaller, but without them the search
+        treats the opponent as a side that only captures, never predicts an
+        enemy runner, and loses to a depth-1 greedy bot. Squaring
+        enemy_farthest makes a single deep enemy runner urgent to stop."""
+        last = self.height - 1
         if turn == 1:
-
-            progress = sum(
-                pos[0]
-                for pos in self.black_positions
-            )
-
-            captured = self.start_pieces - len(self.white_positions)
-
+            mine, theirs = self.black_positions, self.white_positions
+            own_progress = sum(p[0] for p in mine)
+            enemy_progress = sum(last - p[0] for p in theirs)
+            enemy_farthest = max((last - p[0] for p in theirs), default=0)
         else:
+            mine, theirs = self.white_positions, self.black_positions
+            own_progress = sum(last - p[0] for p in mine)
+            enemy_progress = sum(p[0] for p in theirs)
+            enemy_farthest = max((p[0] for p in theirs), default=0)
+        captured = self.start_pieces - len(theirs)
+        lost = self.start_pieces - len(mine)
 
-            progress = sum(
-                self.height - 1 - pos[0]
-                for pos in self.white_positions
-            )
-
-            captured = self.start_pieces - len(self.black_positions)
-
-        return (
-            4 * progress +
-            10 * captured +
-            self.winningscore(turn)
-        )
+        return (4 * own_progress + 10 * captured
+                - 2 * enemy_progress - 5 * lost
+                - 3 * enemy_farthest * enemy_farthest)
     
     def defensive_heuristic2(self, turn):
 
@@ -373,11 +394,11 @@ class State:
 
             pairs = self.get_vertical_pairs(2)
 
+        # wins and losses are scored in utility(), so no winning term is needed here
         return (
             8 * remaining +
             15 * pairs -
-            3 * enemy_progress +
-            self.winningscore(turn)
+            3 * enemy_progress
         )
 
     def offensive_function(self, turn):

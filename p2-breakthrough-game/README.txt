@@ -11,25 +11,25 @@ playing against the computer (bonus).
 1. SOFTWARE ENVIRONMENT
 -----------------------
 - OS tested:      Windows 11 (also runs on macOS / Linux)
-- Python:         3.12 or 3.13 recommended (fill in the exact version you used)
-- Library:        pygame (only needed for the GUI; the experiment scripts use
-                  the standard library only)
+- Python:         tested on 3.15.2 (any version from 3.10 to 3.15 should work)
+- Library:        pygame-ce, the community edition of pygame (only needed for
+                  the GUI; the experiment scripts use the standard library
+                  only). The code imports it as "import pygame".
 
 Install (PowerShell, from the project folder):
 
     python -m venv .venv
     .venv\Scripts\Activate.ps1
-    pip install pygame
+    python -m pip install -r requirements.txt
 
 If PowerShell refuses to run Activate.ps1, run this once and try again:
 
     Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
-If "pip install pygame" fails to build on a very new Python version, either
-use Python 3.12/3.13, or install the community edition, which is imported the
-same way ("import pygame"):
-
-    pip install pygame-ce
+Do not install the original "pygame" package as well: it has no install for
+Python 3.15, and having both installed can conflict. If "No module named
+pygame" appears, check that the terminal shows (.venv) and run
+python -m pip install pygame-ce
 
 
 2. FILES
@@ -51,18 +51,25 @@ breakthroughgame_extend.py  GUI, 5x10 board (long-board variant).
 src/                  Images used by the GUIs (must stay next to the .py files).
 results/              CSV and text output from run_matchups.py.
 human_vs_ai_log.csv   One row per finished human-vs-AI game (written by the GUI).
+requirements.txt      Python packages to install (pygame).
+.vscode/launch.json   VS Code run configuration (runs from the project folder).
 
 
 3. EVALUATION FUNCTIONS (function ids used in the code)
 -------------------------------------------------------
 1  Offensive Heuristic 1   2 * (30 - opponent_pieces) + random()
 2  Defensive Heuristic 1   2 * own_pieces + random()
-3  Offensive Heuristic 2   our design, see report section <n>
-4  Defensive Heuristic 2   our design, see report section <n>
+3  Offensive Heuristic 2   4*own_progress + 10*captured - 2*enemy_progress
+                           - 5*lost - 3*enemy_farthest^2
+4  Defensive Heuristic 2   8*own_pieces + 15*vertical_pairs - 3*enemy_progress
 5  Offensive, long board   used for the 5x10 variant
 6  Defensive, long board   used for the 5x10 variant
 7  Offensive, 3 workers    used for the 3-workers-to-base variant
 8  Defensive, 3 workers    used for the 3-workers-to-base variant
+
+Wins and losses: any finished position scores +1,000,000 (win) or
+-1,000,000 (loss) for every function. The functions above are only used at
+the depth limit.
 
 In the variants, run_matchups.py keeps the same matchup numbers and swaps
 Offensive 2 / Defensive 2 for that variant's own functions
@@ -81,9 +88,14 @@ Offensive 2 / Defensive 2 for that variant's own functions
 
 5. RUNNING THE EXPERIMENTS (no GUI)
 -----------------------------------
-Run every command from the project folder. Use a separate --outdir for each
-command, otherwise the next run overwrites games.csv, summary.csv and
-boards.txt.
+Output always goes inside this project folder: a relative --outdir such as
+results\standard is placed next to the .py files, whichever folder the
+terminal is in. Use a separate --outdir for each command, otherwise the next
+run overwrites games.csv, summary.csv and boards.txt in that folder.
+
+The commands below assume the terminal is in the project folder. From
+anywhere else, give the script's path instead, e.g.
+python p2\run_matchups.py ...
 
 Matchups 1-6, standard rules, 5 games each (noise study), both colours:
 
@@ -108,7 +120,7 @@ BONUS - greedy bot vs minimax / alpha-beta:
 BONUS - plain alpha-beta vs iterative deepening + transposition table:
 
     python run_matchups.py --extra engines --only-extra --outdir results\engines
-    python bench_engines.py > results\bench.txt
+    python bench_engines.py          # also saves results\bench.txt
 
 Other options: --mm-depth N, --ab-depth N, --time-limit SECONDS (for the
 iterative-deepening engine), --verbose (prints every move).
@@ -126,17 +138,14 @@ one game of a matchup takes roughly 30-60 seconds.
 
 6. RUNNING THE GRAPHICAL INTERFACE
 ----------------------------------
-The GUI loads its images from the src folder with a relative path, so it must
-be started FROM the project folder:
+From the project folder:
 
-    cd <path to project folder>
     python breakthroughgame.py            # 8x8 board
     python breakthroughgame_extend.py     # 5x10 board
 
-In VS Code, "Run Python File" uses the folder you opened as the working
-directory. If you opened a parent folder (for example the whole CS591 repo),
-the images are not found. Either open the project folder itself, or add
-"cwd": "${fileDirname}" to the configuration in .vscode\launch.json.
+The GUIs find their images in the src folder next to the .py files, and save
+human_vs_ai_log.csv there too, whichever folder the terminal is in. In VS
+Code, open the file and use "Run Python File".
 
 8x8 GUI controls
     Mouse: click one of your pieces, then click a highlighted square.

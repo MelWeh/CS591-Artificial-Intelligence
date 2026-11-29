@@ -15,14 +15,16 @@ In the extended variants the matchup table is unchanged but "Offensive 2" / "Def
 by the variant's own evaluation functions:
    standard: 3, 4          three (3 workers to base): 7, 8          long (5x10 board): 5, 6
 Colours: the first player listed in a matchup is BLACK (top, moves first), the second is WHITE.
-Outputs (in --outdir): games.csv (one row per game), summary.csv, boards.txt
+Outputs (in --outdir, relative to this project folder): games.csv (one row per game), summary.csv, boards.txt
 """
-import argparse, contextlib, copy, csv, io, os, random, statistics, time
+import argparse, copy, csv, os, random, statistics, time
 
 from model import initial_boardmatrix, make_state
 from minimax_agent import MinimaxAgent
 from alpha_beta_agent import AlphaBetaAgent, AlphaBetaIDAgent
 from greedy_agent import GreedyAgent
+
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))   # folder holding this file
 
 HNAME = {1: "Offensive1", 2: "Defensive1", 3: "Offensive2", 4: "Defensive2",
          5: "OffensiveLong", 6: "DefensiveLong", 7: "Offensive3W", 8: "Defensive3W"}
@@ -145,11 +147,17 @@ def main():
     ap.add_argument("--extra", choices=list(EXTRA), default=None)
     ap.add_argument("--only-extra", action="store_true", help="with --extra: skip the numbered matchups")
     ap.add_argument("--seed", type=int, default=None)
-    ap.add_argument("--outdir", default="results")
+    ap.add_argument("--outdir", default="results",
+                    help="output folder; a relative path is placed inside this project folder")
     ap.add_argument("--verbose", action="store_true")
     a = ap.parse_args()
     if a.seed is not None:
         random.seed(a.seed)
+    # A relative --outdir (e.g. results\\standard) is resolved against the folder this
+    # script lives in, not the terminal's current folder, so the output always lands
+    # next to the project files wherever the command is run from.
+    if not os.path.isabs(a.outdir):
+        a.outdir = os.path.join(PROJECT_DIR, a.outdir)
     os.makedirs(a.outdir, exist_ok=True)
 
     jobs = [] if (a.extra and a.only_extra) else [(str(k), MATCHUPS[k]) for k in a.matchups]
@@ -161,8 +169,6 @@ def main():
         pairs = [(b, w, False)] + ([(w, b, True)] if a.swap else [])
         for first, second, swapped in pairs:
             for r in range(1, a.runs + 1):
-                with contextlib.redirect_stdout(io.StringIO()):
-                    pass
                 res = play(first, second, a.variant, a.mm_depth, a.ab_depth, a.time_limit,
                            verbose=a.verbose)
                 res.update(matchup=mid, run=r, swapped=swapped)

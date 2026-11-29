@@ -1,6 +1,9 @@
 import pygame
 # from pygame.locals import *
 import sys, os, math
+
+# folder holding this file: images and logs are found/saved here wherever the game is started from
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 from minimax_agent import *
 from model import *
 from alpha_beta_agent import *
@@ -137,21 +140,21 @@ class BreakthroughGame:
 
     # load the graphics and rescale them
     def initgraphics(self):
-        self.board = pygame.image.load_extended(os.path.join('src', 'chessboard5x10.png'))
+        self.board = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'chessboard5x10.png'))
         self.board = pygame.transform.scale(self.board, (800, 400))
-        self.blackchess = pygame.image.load_extended(os.path.join('src', 'blackchess.png'))
+        self.blackchess = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'blackchess.png'))
         self.blackchess = pygame.transform.scale(self.blackchess, (self.sizeofcell- 20, self.sizeofcell - 20))
-        self.whitechess = pygame.image.load_extended(os.path.join('src', 'whitechess.png'))
+        self.whitechess = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'whitechess.png'))
         self.whitechess = pygame.transform.scale(self.whitechess, (self.sizeofcell - 20, self.sizeofcell - 20))
-        self.outline = pygame.image.load_extended(os.path.join('src', 'square-outline.png'))
+        self.outline = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'square-outline.png'))
         self.outline = pygame.transform.scale(self.outline, (self.sizeofcell, self.sizeofcell))
-        self.reset = pygame.image.load_extended(os.path.join('src', 'reset.jpg'))
+        self.reset = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'reset.jpg'))
         self.reset = pygame.transform.scale(self.reset, (80, 80))
-        self.winner = pygame.image.load_extended(os.path.join('src', 'winner.png'))
+        self.winner = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'winner.png'))
         self.winner = pygame.transform.scale(self.winner, (250, 250))
-        self.computer = pygame.image.load_extended(os.path.join('src', 'computer.png'))
+        self.computer = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'computer.png'))
         self.computer = pygame.transform.scale(self.computer, (80, 80))
-        self.auto = pygame.image.load_extended(os.path.join('src', 'auto.png'))
+        self.auto = pygame.image.load_extended(os.path.join(PROJECT_DIR, 'src', 'auto.png'))
         self.auto = pygame.transform.scale(self.auto, (80, 80))
 
     # display the graphics in the window
@@ -320,4 +323,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

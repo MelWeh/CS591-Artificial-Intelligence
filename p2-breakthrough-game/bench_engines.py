@@ -2,15 +2,34 @@
 Benchmark for the ADVANCED-TECHNIQUES bonus: plain alpha-beta vs iterative deepening (ID) vs ID + transposition table (TT).
 
   python bench_engines.py            # prints three tables used in the report
+                                     # and saves them to results/bench.txt in this project folder
 
 Uses the deterministic Offensive 2 evaluation so that repeated runs give identical numbers.
 Positions = 12 midgame positions reached by random play from the start position.
 """
-import copy, random, statistics, time
+import copy, os, random, statistics, sys, time
 from model import initial_boardmatrix, make_state, MINNUM, MAXNUM
 from alpha_beta_agent import AlphaBetaAgent, AlphaBetaIDAgent
 
 F = 3   # Offensive 2
+
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))   # folder holding this file
+OUT_FILE = os.path.join(PROJECT_DIR, "results", "bench.txt")
+
+
+class Tee:
+    """Write everything printed to both the terminal and a file."""
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, text):
+        for s in self.streams:
+            s.write(text)
+            s.flush()
+
+    def flush(self):
+        for s in self.streams:
+            s.flush()
 
 
 def positions(n=12):
@@ -74,4 +93,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
+    with open(OUT_FILE, "w") as f:
+        terminal = sys.stdout
+        sys.stdout = Tee(terminal, f)
+        try:
+            main()
+        finally:
+            sys.stdout = terminal
+    print(f"Wrote {OUT_FILE}")
