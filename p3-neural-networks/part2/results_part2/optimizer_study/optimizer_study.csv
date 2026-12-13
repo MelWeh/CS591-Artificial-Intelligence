@@ -1,0 +1,7 @@
+optimizer,lr,epochs_run,best_val_auc,test_macro_auc,test_macro_f1_tuned
+sgd,0.01,15,0.876,0.8756,0.6578
+sgd,0.001,15,0.799,0.7893,0.5506
+sgd_momentum,0.01,15,0.8925,0.9007,0.6989
+sgd_momentum,0.001,15,0.8778,0.8764,0.6571
+adam,0.01,15,0.909,0.9093,0.7322
+adam,0.001,15,0.9156,0.9164,0.7219
