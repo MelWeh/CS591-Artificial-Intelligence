@@ -1,6 +1,6 @@
 CS 591 Programming Project 2 - Breakthrough
 ===========================================
-Team: Melissa Weitekamp, Hasibur Rahman
+Team: Melissa W., Hasibur R.
 
 Minimax and alpha-beta agents for the two-player game Breakthrough, with four
 evaluation functions, two rule variants (bonus), a greedy depth-1 bot (bonus),

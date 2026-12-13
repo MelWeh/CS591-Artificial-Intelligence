@@ -1,6 +1,6 @@
 # CS 591 Project 3 — SGD Optimizer & Neural Network
 
-**Team:** _Name, Student ID, graduate/undergraduate_ · _Name, Student ID, graduate/undergraduate_
+**Team:** Melissa W. · Hasibur R.
 
 | Part | What it does | Script |
 | --- | --- | --- |

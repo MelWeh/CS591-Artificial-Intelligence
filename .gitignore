@@ -1,4 +1,8 @@
-.venv/
+# Python caches and virtual environments (any project folder)
 __pycache__/
+*.pyc
+.venv/
+
+# Project 3 dataset and cache
+data/
 *.npz
-tfenv/
