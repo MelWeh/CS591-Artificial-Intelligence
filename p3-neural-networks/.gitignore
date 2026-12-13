@@ -1,1 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
 
+# PTB-XL dataset (1.7 GB download) and the ~1 GB signal cache - never commit these
+data/
+*.npz
+
+# Large model file (~37 MB); the CNN model (cnn1d.keras, ~3.5 MB) is kept
+part2/results_part2/mlp_baseline.keras
+
+# Submission zips and editor/OS clutter
+*_P3.zip
+.vscode/
+.DS_Store
+Thumbs.db

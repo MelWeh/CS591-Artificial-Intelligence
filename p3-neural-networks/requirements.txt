@@ -1,0 +1,13 @@
+# CS591 Project 3 - install with:  pip install -r requirements.txt
+# Use Python 3.11 or 3.12 (TensorFlow lags behind the newest Python releases).
+
+# Part 1 (GD / SGD curve fitting)
+numpy>=1.24
+matplotlib>=3.7
+pillow>=10.0          # writes the Part 1 GIFs
+
+# Part 2 (1D CNN on PTB-XL)
+tensorflow>=2.15
+pandas>=2.0
+scikit-learn>=1.3
+wfdb>=4.1             # reads the PTB-XL .dat/.hea waveform files
