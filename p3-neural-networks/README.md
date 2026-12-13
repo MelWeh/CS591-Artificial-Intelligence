@@ -7,7 +7,7 @@
 | 1 | Hand-written Gradient Descent and mini-batch SGD fitting polynomials to 100 (X, Y) points | `part1/part1_gd_sgd.py` |
 | 2 | 1D CNN in TensorFlow that detects 5 heart-condition classes from raw 12-lead ECGs (PTB-XL), with an MLP baseline and an optimizer study | `part2/part2_ptbxl_ecg.py` |
 
-```
+```text
 p3-neural-networks/
 ├── README.md
 ├── requirements.txt
@@ -74,7 +74,7 @@ Test-Path data\ptb-xl\ptbxl_database.csv     # should print True
 ```
 
 - If the expanded folder has a slightly different name, check it with `dir data` and rename that folder instead.
-- *"End of Central Directory record could not be found"* means the download was cut off. Resume it with `curl.exe -L -C - --retry 5 -o data\ptb-xl.zip https://physionet.org/content/ptb-xl/get-zip/1.0.3/`, or download it in a browser.
+- _"End of Central Directory record could not be found"_ means the download was cut off. Resume it with `curl.exe -L -C - --retry 5 -o data\ptb-xl.zip https://physionet.org/content/ptb-xl/get-zip/1.0.3/`, or download it in a browser.
 - If PTB-XL is already somewhere else on your computer, skip the download and add `--data-dir "C:\path\to\ptb-xl"` to the commands below.
 
 ### Run
@@ -122,7 +122,7 @@ Replace `Leader_First_Last` with the team leader's name. The peer review form is
 
 ## Sources and acknowledgements
 
-- Wagner, P. et al. "PTB-XL, a large publicly available electrocardiography dataset." *Scientific Data* 7, 154 (2020). Data: PhysioNet, https://physionet.org/content/ptb-xl/1.0.3/ (CC BY 4.0).
-- Goldberger, A. et al. "PhysioBank, PhysioToolkit, and PhysioNet." *Circulation* 101(23), e215–e220 (2000).
-- Strodthoff, N. et al. "Deep learning for ECG analysis: benchmarks and insights from PTB-XL." *IEEE Journal of Biomedical and Health Informatics* 25(5), 1519–1528 (2021). Benchmark code: https://github.com/helme/ecg_ptbxl_benchmarking
+- Wagner, P. et al. "PTB-XL, a large publicly available electrocardiography dataset." _Scientific Data_ 7, 154 (2020). Data: PhysioNet, <https://physionet.org/content/ptb-xl/1.0.3/> (CC BY 4.0).
+- Goldberger, A. et al. "PhysioBank, PhysioToolkit, and PhysioNet." _Circulation_ 101(23), e215–e220 (2000).
+- Strodthoff, N. et al. "Deep learning for ECG analysis: benchmarks and insights from PTB-XL." _IEEE Journal of Biomedical and Health Informatics_ 25(5), 1519–1528 (2021). Benchmark code: <https://github.com/helme/ecg_ptbxl_benchmarking>
 - The PTB-XL loading code follows `example_physionet.py`, which ships with the dataset.
